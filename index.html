@@ -1056,10 +1056,11 @@
 
       <div class="material-tabs" id="materialTabs">
         <button type="button" class="mat-tab active" data-mat="hardwood" onclick="selectMaterial('hardwood')" data-i18n="tab_hardwood">Hardwood (Solid &amp; Engineered)</button>
-        <button type="button" class="mat-tab" data-mat="vinyl" onclick="selectMaterial('vinyl')" data-i18n="tab_vinyl">Luxury Vinyl (LVP)</button>
-        <button type="button" class="mat-tab" data-mat="carpet" onclick="selectMaterial('carpet')" data-i18n="tab_carpet">Carpet &amp; Rugs</button>
+        <button type="button" class="mat-tab" data-mat="vinyl" onclick="selectMaterial('vinyl')" data-i18n="tab_vinyl">Vinyl Flooring (LVP &amp; Sheet)</button>
+        <button type="button" class="mat-tab" data-mat="carpet" onclick="selectMaterial('carpet')" data-i18n="tab_carpet">Carpet &amp; Area Rugs</button>
         <button type="button" class="mat-tab" data-mat="tile" onclick="selectMaterial('tile')" data-i18n="tab_tile">Tile &amp; Natural Stone</button>
-        <button type="button" class="mat-tab" data-mat="laminate" onclick="selectMaterial('laminate')" data-i18n="tab_laminate">Architectural Laminate</button>
+        <button type="button" class="mat-tab" data-mat="laminate" onclick="selectMaterial('laminate')" data-i18n="tab_laminate">Laminate Flooring</button>
+        <button type="button" class="mat-tab" data-mat="commercial" onclick="selectMaterial('commercial')" data-i18n="tab_commercial">High-Traffic Commercial</button>
       </div>
 
       <div class="studio-card">
@@ -1136,10 +1137,11 @@
             <label for="calcMaterialSelect" data-i18n="calc_lbl_mat">2. Flooring Material</label>
             <select id="calcMaterialSelect" class="calc-select" onchange="recalcEstimate()">
               <option value="hardwood">Hardwood (Solid &amp; Engineered)</option>
-              <option value="vinyl">Luxury Vinyl Plank (LVP)</option>
-              <option value="carpet">Carpet (Residential / Commercial)</option>
-              <option value="tile">Porcelain Tile &amp; Stone</option>
-              <option value="laminate">Architectural Laminate</option>
+              <option value="vinyl">Vinyl Flooring (LVP &amp; Sheet)</option>
+              <option value="carpet">Carpet &amp; Area Rugs</option>
+              <option value="tile">Tile &amp; Natural Stone</option>
+              <option value="laminate">Laminate Flooring</option>
+              <option value="commercial">High-Traffic Commercial Flooring</option>
             </select>
           </div>
 
@@ -1374,10 +1376,11 @@
               <label for="fService" data-i18n="f_service">Flooring Type</label>
               <select id="fService" class="form-control">
                 <option value="Hardwood">Hardwood (Solid &amp; Engineered)</option>
-                <option value="Luxury Vinyl (LVP)">Luxury Vinyl Plank (LVP)</option>
-                <option value="Carpet">Carpet &amp; Rugs</option>
-                <option value="Tile &amp; Stone">Porcelain Tile &amp; Stone</option>
-                <option value="Laminate">Architectural Laminate</option>
+                <option value="Vinyl Flooring">Vinyl Flooring (LVP &amp; Sheet)</option>
+                <option value="Carpet & Area Rugs">Carpet &amp; Area Rugs</option>
+                <option value="Tile & Stone">Tile &amp; Natural Stone</option>
+                <option value="Laminate Flooring">Laminate Flooring</option>
+                <option value="High-Traffic Commercial">High-Traffic Commercial</option>
                 <option value="Multiple / Not Sure">Multiple / Need Advice</option>
               </select>
             </div>
@@ -1463,19 +1466,19 @@
         traffic: 95, water: 100, comfort: 82
       },
       carpet: {
-        img: 'images/hero_commercial_carpet.jpg',
+        img: 'images_opt2/opt2_rugs.jpg',
         rateMin: 3.75, rateMax: 6.75,
         en: {
-          badge: 'Residential Plush & Commercial Tiles',
-          title: 'Carpet & Commercial Flooring',
-          desc: 'From ultra-soft stain-resistant residential carpet for cozy bedrooms to modular commercial carpet tiles built for offices, corridors, hotels, and high-traffic facilities.',
-          tags: ['Bedrooms', 'Stairs & Lofts', 'Corporate Offices', 'Hospitality', 'Schools']
+          badge: 'Plush Carpet & Area Rugs',
+          title: 'Carpet & Area Rugs',
+          desc: 'Ultra-soft, stain-resistant residential carpet, custom stair runners, and tailored area rugs installed with clean invisible seams and cushioned padding for lasting comfort.',
+          tags: ['Bedrooms', 'Living Rooms', 'Stairs & Runners', 'Family Rooms', 'Master Suites']
         },
         es: {
-          badge: 'Residencial y Alfombra Comercial',
-          title: 'Alfombra Residencial y Comercial',
-          desc: 'Desde alfombra residencial suave resistente a manchas para recamaras hasta loseta modular comercial de uso rudo para oficinas, pasillos, hoteles y edificios.',
-          tags: ['Recamaras', 'Escaleras', 'Oficinas Corporativas', 'Hoteles', 'Escuelas']
+          badge: 'Alfombra Residencial y Tapetes',
+          title: 'Alfombra y Tapetes (Area Rugs)',
+          desc: 'Alfombra residencial suave y resistente a manchas, tapetes a la medida y corredores de escalera instalados con uniones limpias y bajo-alfombra acolchado.',
+          tags: ['Recamaras', 'Salas', 'Escaleras y Pasillos', 'Cuartos Familiares', 'Suites']
         },
         traffic: 84, water: 45, comfort: 100
       },
@@ -1484,7 +1487,7 @@
         rateMin: 9.5, rateMax: 16.0,
         en: {
           badge: 'Porcelain & Natural Stone',
-          title: 'Porcelain Tile & Natural Stone',
+          title: 'Tile & Natural Stone',
           desc: 'Architectural longevity with crisp grout lines and effortless maintenance. Precision-leveled porcelain, ceramic, and natural stone installations for kitchens, baths, foyers, and commercial lobbies.',
           tags: ['Kitchens', 'Bathrooms', 'Entry Foyers', 'Restaurants', 'Commercial Lobbies']
         },
@@ -1500,18 +1503,35 @@
         img: 'images_opt2/opt2_laminate.jpg',
         rateMin: 4.75, rateMax: 7.75,
         en: {
-          badge: 'High-Definition AC4 / AC5',
-          title: 'Architectural Laminate',
-          desc: 'Rich wood-grain visuals with heavy abrasion resistance at an exceptional price point. Fast, clean floating installations with sound-dampening underlayment.',
+          badge: 'Scratch-Resistant AC4 / AC5',
+          title: 'Laminate Flooring',
+          desc: 'Scratch-resistant, realistic wood-look laminate planks delivering modern style and dependable durability at a budget-friendly price with fast, clean floating installation.',
           tags: ['Living Areas', 'Home Offices', 'Rental Properties', 'Bedrooms', 'Budget Upgrades']
         },
         es: {
           badge: 'Alta Resistencia AC4 / AC5',
-          title: 'Piso Laminado Arquitectonico',
-          desc: 'Veta de madera de alta definicion con gran resistencia al desgaste y excelente relacion calidad-precio. Instalacion rapida y limpia con bajo-piso acustico.',
+          title: 'Piso Laminado (Laminate Flooring)',
+          desc: 'Duelas laminadas resistentes a rayaduras con apariencia realista de madera natural, estilo moderno y excelente precio con instalacion rapida y limpia.',
           tags: ['Salas', 'Oficinas en Casa', 'Propiedades de Renta', 'Recamaras', 'Remodelacion Rapida']
         },
         traffic: 88, water: 75, comfort: 80
+      },
+      commercial: {
+        img: 'images/hero_commercial_carpet.jpg',
+        rateMin: 5.25, rateMax: 9.50,
+        en: {
+          badge: 'Heavy-Duty Commercial Grade',
+          title: 'High-Traffic Commercial',
+          desc: 'Large-scale commercial carpet, modular tiles, and heavy-duty resilient flooring built for banquet halls, corporate offices, hospitals, schools, retail stores, and hospitality venues.',
+          tags: ['Banquet Halls', 'Corporate Offices', 'Schools & Hospitals', 'Restaurants', 'Hospitality']
+        },
+        es: {
+          badge: 'Grado Comercial de Alto Trafico',
+          title: 'Pisos Comerciales de Alto Trafico',
+          desc: 'Alfombra comercial a gran escala, loseta modular y pisos de uso rudo para salones de eventos, oficinas corporativas, hospitales, escuelas, restaurantes y hoteles.',
+          tags: ['Salones de Eventos', 'Oficinas', 'Escuelas y Clinicas', 'Restaurantes', 'Hoteles']
+        },
+        traffic: 100, water: 85, comfort: 88
       }
     };
 
@@ -1538,10 +1558,11 @@
         studio_title: 'Explore Every Surface Before You Commit',
         studio_subtitle: 'Select a flooring category below to inspect durability ratings, ideal room applications, and expert installation recommendations.',
         tab_hardwood: 'Hardwood (Solid & Engineered)',
-        tab_vinyl: 'Luxury Vinyl (LVP)',
-        tab_carpet: 'Carpet & Rugs',
+        tab_vinyl: 'Vinyl Flooring (LVP & Sheet)',
+        tab_carpet: 'Carpet & Area Rugs',
         tab_tile: 'Tile & Natural Stone',
-        tab_laminate: 'Architectural Laminate',
+        tab_laminate: 'Laminate Flooring',
+        tab_commercial: 'High-Traffic Commercial',
         spec_traffic: 'Heavy Traffic Durability',
         spec_water: 'Water & Moisture Resistance',
         spec_comfort: 'Warmth & Acoustic Comfort',
@@ -1626,10 +1647,11 @@
         studio_title: 'Explora Cada Superficie Antes de Elegir',
         studio_subtitle: 'Selecciona una categoria de piso para revisar durabilidad, espacios recomendados y detalles de instalacion profesional.',
         tab_hardwood: 'Madera (Hardwood)',
-        tab_vinyl: 'Vinilo de Lujo (LVP)',
+        tab_vinyl: 'Piso Vinilico (LVP y Rollo)',
         tab_carpet: 'Alfombra y Tapetes',
         tab_tile: 'Porcelanato y Piedra',
         tab_laminate: 'Piso Laminado',
+        tab_commercial: 'Comercial Alto Trafico',
         spec_traffic: 'Resistencia a Trafico Pesado',
         spec_water: 'Resistencia al Agua y Humedad',
         spec_comfort: 'Calidez y Confort Acustico',
@@ -1792,7 +1814,7 @@
       const range = document.getElementById('calcPriceRange').textContent;
       const summary = document.getElementById('calcSummaryLine').textContent;
 
-      const mapVal = { hardwood: 'Hardwood', vinyl: 'Luxury Vinyl (LVP)', carpet: 'Carpet', tile: 'Tile & Stone', laminate: 'Laminate' };
+      const mapVal = { hardwood: 'Hardwood', vinyl: 'Vinyl Flooring', carpet: 'Carpet & Area Rugs', tile: 'Tile & Stone', laminate: 'Laminate Flooring', commercial: 'High-Traffic Commercial' };
       document.getElementById('fService').value = mapVal[matKey] || 'Hardwood';
       document.getElementById('fNotes').value =
         (currentLang === 'es' ? 'Estimado en linea: ' : 'Online Estimate Request: ') +
