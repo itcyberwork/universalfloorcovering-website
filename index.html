@@ -1,0 +1,1881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universal Floor Covering | Architectural Residential & Commercial Flooring - Detroit, MI</title>
+  <meta name="description" content="Universal Floor Covering in Detroit, Michigan. Expert installation of Hardwood, Luxury Vinyl Plank, Commercial Carpet, Tile & Stone, and Laminate. Schedule a free in-home estimate today." />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #F8F6F1;
+      --bg-surface: #FFFFFF;
+      --bg-dark: #151311;
+      --bg-dark-elev: #201D1A;
+      --ink-primary: #171513;
+      --ink-secondary: #5C564E;
+      --ink-muted: #8A8277;
+      --brass: #B88A44;
+      --brass-deep: #946B2D;
+      --brass-soft: rgba(184, 138, 68, 0.13);
+      --border-light: rgba(23, 21, 19, 0.10);
+      --border-dark: rgba(255, 255, 255, 0.12);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --shadow-soft: 0 18px 50px rgba(21, 19, 17, 0.07);
+      --shadow-card: 0 10px 30px rgba(21, 19, 17, 0.05);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    button { font-family: inherit; cursor: pointer; }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* TOP ARCHITECTURAL BAR */
+    .top-strip {
+      background: var(--bg-dark);
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 12px;
+      letter-spacing: 0.4px;
+      border-bottom: 1px solid rgba(184, 138, 68, 0.25);
+    }
+    .top-strip-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 0;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .top-strip-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .top-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--brass);
+      display: inline-block;
+    }
+    .top-strip a:hover { color: #fff; }
+
+    /* HEADER / STICKY NAV */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(248, 246, 241, 0.90);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+      gap: 20px;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-link img {
+      height: 46px;
+      width: auto;
+      object-fit: contain;
+    }
+    .brand-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: var(--ink-primary);
+    }
+    .brand-sub {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.6px;
+      color: var(--brass-deep);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .nav-links a {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--ink-primary); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .lang-pill {
+      display: inline-flex;
+      background: #ECE8DF;
+      border: 1px solid var(--border-light);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      transition: all 0.2s;
+    }
+    .lang-btn.active {
+      background: var(--bg-dark);
+      color: #fff;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      background: var(--bg-dark);
+      color: #fff;
+      border: 1px solid var(--bg-dark);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      transition: all 0.25s;
+    }
+    .btn-primary:hover {
+      background: var(--brass-deep);
+      border-color: var(--brass-deep);
+      transform: translateY(-1px);
+    }
+    .btn-brass {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 28px;
+      background: var(--brass);
+      color: #151311;
+      border: 1px solid var(--brass);
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      transition: all 0.25s;
+    }
+    .btn-brass:hover {
+      background: #CA9C53;
+      transform: translateY(-1px);
+    }
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 26px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+      transition: all 0.25s;
+    }
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: #fff;
+    }
+
+    /* FULL-BLEED ARCHITECTURAL HERO */
+    .hero {
+      position: relative;
+      min-height: 82vh;
+      display: flex;
+      align-items: center;
+      background: var(--bg-dark);
+      color: #fff;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('images_opt2/opt2_hero_hardwood.jpg') center center / cover no-repeat;
+      transform: scale(1.03);
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(100deg, rgba(17, 15, 13, 0.88) 0%, rgba(17, 15, 13, 0.66) 52%, rgba(17, 15, 13, 0.28) 100%);
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: end;
+      padding: 88px 0 78px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2.2px;
+      color: #E2BE7F;
+      margin-bottom: 18px;
+    }
+    .eyebrow-line {
+      width: 34px;
+      height: 1px;
+      background: var(--brass);
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(44px, 5.8vw, 72px);
+      font-weight: 600;
+      line-height: 1.03;
+      letter-spacing: -0.5px;
+      margin-bottom: 22px;
+      color: #fff;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: #E6C78E;
+      font-weight: 500;
+    }
+    .hero-lead {
+      font-size: 16.5px;
+      color: rgba(255, 255, 255, 0.82);
+      max-width: 560px;
+      margin-bottom: 34px;
+      line-height: 1.65;
+    }
+    .hero-cta-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .hero-glass-card {
+      background: rgba(21, 19, 17, 0.74);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(18px);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      color: #fff;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+    }
+    .hero-card-logo {
+      height: 44px;
+      width: auto;
+      margin-bottom: 18px;
+      object-fit: contain;
+    }
+    .hero-card-quote {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-style: italic;
+      line-height: 1.35;
+      color: #F4ECE0;
+      margin-bottom: 20px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .hero-stat strong {
+      display: block;
+      font-size: 20px;
+      font-weight: 800;
+      color: #E2BE7F;
+      line-height: 1.15;
+    }
+    .hero-stat span {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.68);
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+    }
+
+    /* SECTION COMMONS */
+    .section {
+      padding: 92px 0;
+    }
+    .section-dark {
+      background: var(--bg-dark);
+      color: #fff;
+    }
+    .section-white {
+      background: var(--bg-surface);
+    }
+    .section-header {
+      max-width: 720px;
+      margin-bottom: 48px;
+    }
+    .section-header.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+    .section-kicker {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2.2px;
+      color: var(--brass-deep);
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+    .section-dark .section-kicker { color: #E2BE7F; }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(34px, 4.2vw, 52px);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -0.4px;
+      margin-bottom: 14px;
+    }
+    .section-subtitle {
+      font-size: 15.5px;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+    .section-dark .section-subtitle { color: rgba(255, 255, 255, 0.72); }
+
+    /* INTERACTIVE SHOWROOM MATERIAL STUDIO */
+    .material-tabs {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+    .mat-tab {
+      padding: 12px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 13.5px;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    .mat-tab:hover {
+      border-color: var(--brass);
+      color: var(--ink-primary);
+    }
+    .mat-tab.active {
+      background: var(--bg-dark);
+      color: #fff;
+      border-color: var(--bg-dark);
+      box-shadow: 0 8px 20px rgba(21, 19, 17, 0.16);
+    }
+
+    .studio-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      box-shadow: var(--shadow-soft);
+    }
+    .studio-photo-wrap {
+      position: relative;
+      min-height: 440px;
+      background: #1C1A17;
+      overflow: hidden;
+    }
+    .studio-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .studio-card:hover .studio-photo-wrap img { transform: scale(1.03); }
+    .studio-badge {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background: rgba(21, 19, 17, 0.84);
+      backdrop-filter: blur(10px);
+      color: #E2BE7F;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border: 1px solid rgba(226, 190, 127, 0.35);
+    }
+    .studio-info {
+      padding: 40px 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+    }
+    .studio-info h3 {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1.12;
+      margin-bottom: 12px;
+    }
+    .studio-info p {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+    .spec-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 18px 0;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .spec-row {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .spec-row-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+    .spec-track {
+      height: 6px;
+      background: #ECE7DD;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .spec-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--brass-deep), #D5A85C);
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+    .ideal-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .ideal-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-light);
+      color: var(--ink-secondary);
+    }
+
+    /* INTERACTIVE ESTIMATOR CALCULATOR */
+    .calc-shell {
+      background: var(--bg-dark-elev);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 38px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+    .calc-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .calc-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #E2BE7F;
+      margin-bottom: 8px;
+    }
+    .calc-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .calc-input, .calc-select {
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .calc-select option {
+      background: #1B1916;
+      color: #fff;
+    }
+    .calc-input:focus, .calc-select:focus {
+      border-color: var(--brass);
+    }
+    .calc-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .calc-pill {
+      padding: 11px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.04);
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-align: center;
+      transition: all 0.2s;
+    }
+    .calc-pill.active {
+      background: var(--brass);
+      color: #151311;
+      border-color: var(--brass);
+    }
+    .calc-result {
+      background: linear-gradient(155deg, #28231D 0%, #191613 100%);
+      border: 1px solid rgba(184, 138, 68, 0.42);
+      border-radius: var(--radius-md);
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .calc-result-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+    .calc-price-range {
+      font-family: var(--font-serif);
+      font-size: clamp(34px, 3.6vw, 46px);
+      font-weight: 700;
+      color: #E8C98F;
+      line-height: 1.08;
+      margin: 6px 0;
+    }
+    .calc-breakdown {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 16px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 13.5px;
+    }
+    .calc-b-row {
+      display: flex;
+      justify-content: space-between;
+      color: rgba(255, 255, 255, 0.8);
+    }
+    .calc-b-row strong { color: #fff; }
+    .calc-disclaimer {
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.56);
+      line-height: 1.5;
+    }
+
+    /* SECTORS EDITORIAL BENTO */
+    .sectors-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .sector-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .sector-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-soft);
+    }
+    .sector-img {
+      height: 235px;
+      width: 100%;
+      object-fit: cover;
+    }
+    .sector-body {
+      padding: 28px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .sector-num {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      color: var(--brass-deep);
+      text-transform: uppercase;
+    }
+    .sector-body h3 {
+      font-family: var(--font-serif);
+      font-size: 30px;
+      font-weight: 600;
+      line-height: 1.12;
+    }
+    .sector-body p {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    /* 4-STEP WHITE-GLOVE PROCESS */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .process-card {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+    }
+    .process-step {
+      font-family: var(--font-serif);
+      font-size: 38px;
+      font-weight: 700;
+      color: var(--brass);
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .process-card h4 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .process-card p {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    /* BRANDS BAR */
+    .brands-strip {
+      background: var(--bg-canvas);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      padding: 58px 0;
+    }
+    .brands-row {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .brand-tile {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 92px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(21, 19, 17, 0.04);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .brand-tile:hover {
+      transform: translateY(-2px);
+      border-color: rgba(184, 138, 68, 0.45);
+    }
+    .brand-wordmark {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      line-height: 1.05;
+      user-select: none;
+    }
+    .brand-wordmark-main {
+      font-family: var(--font-serif);
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+    .brand-wordmark-sub {
+      font-size: 8.5px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+    @media (max-width: 980px) {
+      .brands-row { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .brands-row { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* CONTACT & ESTIMATE FORM */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 44px;
+      align-items: start;
+    }
+    .contact-info-box {
+      background: var(--bg-dark);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .contact-info-box h3 {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1.12;
+    }
+    .contact-detail {
+      padding: 16px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .contact-detail span {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #E2BE7F;
+      margin-bottom: 4px;
+    }
+    .contact-detail strong, .contact-detail a {
+      font-size: 17px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .contact-form-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 40px 38px;
+      box-shadow: var(--shadow-soft);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .form-group label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+    }
+    .form-control {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(23, 21, 19, 0.18);
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-size: 14.5px;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .form-control:focus {
+      border-color: var(--brass-deep);
+      background: #fff;
+    }
+    textarea.form-control { min-height: 115px; resize: vertical; }
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 22px;
+      background: #1B7A43;
+      color: #fff;
+      border: 1px solid #1B7A43;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      transition: all 0.25s;
+    }
+    .btn-whatsapp:hover {
+      background: #146135;
+      border-color: #146135;
+      transform: translateY(-1px);
+    }
+    .form-actions-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 4px;
+    }
+    .form-channels-note {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      .form-actions-row { grid-template-columns: 1fr; }
+    }
+    .form-success {
+      display: none;
+      margin-top: 16px;
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+      background: #ECF8F0;
+      border: 1px solid #30A46C;
+      color: #165B38;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: #0F0E0C;
+      color: rgba(255, 255, 255, 0.72);
+      padding: 52px 0 32px;
+      border-top: 1px solid rgba(184, 138, 68, 0.25);
+    }
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+    }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-top: 22px;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.54);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 980px) {
+      .nav-links { display: none; }
+      .hero-grid, .studio-card, .calc-shell, .contact-grid { grid-template-columns: 1fr; }
+      .sectors-grid { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .studio-photo-wrap { min-height: 300px; }
+    }
+    @media (max-width: 600px) {
+      .process-grid, .form-grid, .calc-row-2 { grid-template-columns: 1fr; }
+      .hero-stats { grid-template-columns: repeat(3, 1fr); }
+      .calc-shell, .contact-form-card, .contact-info-box, .studio-info { padding: 24px 20px; }
+      .brand-meta { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP ARCHITECTURAL BAR -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-strip-left">
+        <span data-i18n="top_location">Detroit, Michigan 48209 &amp; Metro Detroit</span>
+        <span class="top-dot"></span>
+        <span data-i18n="top_scope">Residential, Commercial &amp; New Construction</span>
+      </div>
+      <div class="top-strip-left">
+        <a href="mailto:info@universalfloorcovering.com">info@universalfloorcovering.com</a>
+        <span class="top-dot"></span>
+        <a href="tel:2486323647" style="font-weight:700; color:#E2BE7F;">(248) 632-3647</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link">
+        <img src="images/logo_dark.png" alt="Universal Floor Covering Logo" />
+        <div class="brand-meta">
+          <span class="brand-title">Universal Floor Covering</span>
+          <span class="brand-sub">universalfloorcovering.com</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#materials" data-i18n="nav_materials">Flooring Studio</a>
+        <a href="#calculator" data-i18n="nav_calculator">Instant Estimator</a>
+        <a href="#sectors" data-i18n="nav_sectors">Project Sectors</a>
+        <a href="#process" data-i18n="nav_process">Our Process</a>
+        <a href="#contact" data-i18n="nav_contact">Free Estimate</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-pill" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btnLangEn" onclick="setLanguage('en')">EN</button>
+          <button type="button" class="lang-btn" id="btnLangEs" onclick="setLanguage('es')">ES</button>
+        </div>
+        <a href="#contact" class="btn-primary" data-i18n="nav_cta">Free Estimate</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ARCHITECTURAL FULL-BLEED HERO -->
+  <section class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          <span data-i18n="hero_eyebrow">Detroit Architectural Flooring Specialists</span>
+        </div>
+        <h1 data-i18n-html="hero_title">Crafted Floors Built for <em>Timeless Spaces.</em></h1>
+        <p class="hero-lead" data-i18n="hero_lead">
+          Precision installation of Hardwood, Luxury Vinyl Plank, Commercial Carpet, Tile &amp; Stone, and Laminate across Detroit and Metro Michigan. Dedicated to helping you find the perfect look at the best price.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#contact" class="btn-brass" data-i18n="hero_cta_primary">Schedule Free In-Home Estimate</a>
+          <a href="#calculator" class="btn-outline-light" data-i18n="hero_cta_secondary">Try Instant Sq. Ft. Estimator</a>
+        </div>
+      </div>
+
+      <div class="hero-glass-card">
+        <img src="images/logo_white.png" alt="Universal Floor Covering" class="hero-card-logo" />
+        <div class="hero-card-quote" data-i18n="hero_quote">
+          "We are dedicated to helping you find the perfect look for the best price."
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong>100%</strong>
+            <span data-i18n="stat_install">Expert Install</span>
+          </div>
+          <div class="hero-stat">
+            <strong>6+</strong>
+            <span data-i18n="stat_materials">Floor Types</span>
+          </div>
+          <div class="hero-stat">
+            <strong>FREE</strong>
+            <span data-i18n="stat_estimate">In-Home Quote</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE FLOORING STUDIO -->
+  <section class="section" id="materials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="studio_kicker">Interactive Material Studio</span>
+        <h2 class="section-title" data-i18n="studio_title">Explore Every Surface Before You Commit</h2>
+        <p class="section-subtitle" data-i18n="studio_subtitle">
+          Select a flooring category below to inspect durability ratings, ideal room applications, and expert installation recommendations.
+        </p>
+      </div>
+
+      <div class="material-tabs" id="materialTabs">
+        <button type="button" class="mat-tab active" data-mat="hardwood" onclick="selectMaterial('hardwood')" data-i18n="tab_hardwood">Hardwood (Solid &amp; Engineered)</button>
+        <button type="button" class="mat-tab" data-mat="vinyl" onclick="selectMaterial('vinyl')" data-i18n="tab_vinyl">Luxury Vinyl (LVP)</button>
+        <button type="button" class="mat-tab" data-mat="carpet" onclick="selectMaterial('carpet')" data-i18n="tab_carpet">Carpet &amp; Rugs</button>
+        <button type="button" class="mat-tab" data-mat="tile" onclick="selectMaterial('tile')" data-i18n="tab_tile">Tile &amp; Natural Stone</button>
+        <button type="button" class="mat-tab" data-mat="laminate" onclick="selectMaterial('laminate')" data-i18n="tab_laminate">Architectural Laminate</button>
+      </div>
+
+      <div class="studio-card">
+        <div class="studio-photo-wrap">
+          <img id="studioImg" src="images_opt2/opt2_hero_hardwood.jpg" alt="Flooring Material Preview" />
+          <div class="studio-badge" id="studioBadge">Solid &amp; Engineered Oak</div>
+        </div>
+        <div class="studio-info">
+          <div>
+            <h3 id="studioTitle">Solid &amp; Engineered Hardwood</h3>
+            <p id="studioDesc">Warm architectural character that raises property value. Precision-acclimated and installed over leveled subfloors for quiet, gap-free performance across Michigan seasons.</p>
+          </div>
+
+          <div class="spec-bars">
+            <div class="spec-row">
+              <div class="spec-row-top">
+                <span data-i18n="spec_traffic">Heavy Traffic Durability</span>
+                <span id="valTraffic">90%</span>
+              </div>
+              <div class="spec-track"><div class="spec-fill" id="barTraffic" style="width:90%;"></div></div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-row-top">
+                <span data-i18n="spec_water">Water &amp; Moisture Resistance</span>
+                <span id="valWater">65%</span>
+              </div>
+              <div class="spec-track"><div class="spec-fill" id="barWater" style="width:65%;"></div></div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-row-top">
+                <span data-i18n="spec_comfort">Warmth &amp; Acoustic Comfort</span>
+                <span id="valComfort">85%</span>
+              </div>
+              <div class="spec-track"><div class="spec-fill" id="barComfort" style="width:85%;"></div></div>
+            </div>
+          </div>
+
+          <div>
+            <div style="font-size:11.5px; font-weight:800; text-transform:uppercase; letter-spacing:1px; color:var(--ink-muted); margin-bottom:8px;" data-i18n="spec_ideal_label">Recommended Spaces</div>
+            <div class="ideal-tags" id="studioTags"></div>
+          </div>
+
+          <div>
+            <button type="button" class="btn-primary" onclick="jumpToEstimatorWithMaterial()" data-i18n="studio_btn">Estimate Cost for This Flooring</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE INSTANT ESTIMATOR -->
+  <section class="section section-dark" id="calculator">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="calc_kicker">Instant Project Estimator</span>
+        <h2 class="section-title" data-i18n="calc_title">Calculate Your Area &amp; Turnkey Estimate in Seconds</h2>
+        <p class="section-subtitle" data-i18n="calc_subtitle">
+          Enter your room dimensions or total square footage to see recommended material quantity (including standard 10% cut allowance) and a realistic installed budget range.
+        </p>
+      </div>
+
+      <div class="calc-shell">
+        <div class="calc-controls">
+          <div class="calc-field">
+            <label data-i18n="calc_lbl_sector">1. Property Type</label>
+            <div class="calc-pills" id="calcSectorPills">
+              <button type="button" class="calc-pill active" data-sector="residential" onclick="setCalcSector('residential')" data-i18n="sec_res">Residential</button>
+              <button type="button" class="calc-pill" data-sector="commercial" onclick="setCalcSector('commercial')" data-i18n="sec_com">Commercial</button>
+              <button type="button" class="calc-pill" data-sector="newbuild" onclick="setCalcSector('newbuild')" data-i18n="sec_new">New Construction</button>
+            </div>
+          </div>
+
+          <div class="calc-field">
+            <label for="calcMaterialSelect" data-i18n="calc_lbl_mat">2. Flooring Material</label>
+            <select id="calcMaterialSelect" class="calc-select" onchange="recalcEstimate()">
+              <option value="hardwood">Hardwood (Solid &amp; Engineered)</option>
+              <option value="vinyl">Luxury Vinyl Plank (LVP)</option>
+              <option value="carpet">Carpet (Residential / Commercial)</option>
+              <option value="tile">Porcelain Tile &amp; Stone</option>
+              <option value="laminate">Architectural Laminate</option>
+            </select>
+          </div>
+
+          <div class="calc-row-2">
+            <div class="calc-field">
+              <label for="calcWidth" data-i18n="calc_lbl_width">3. Room Width (ft)</label>
+              <input type="number" id="calcWidth" class="calc-input" value="20" min="4" max="500" oninput="syncFromDimensions()" />
+            </div>
+            <div class="calc-field">
+              <label for="calcLength" data-i18n="calc_lbl_length">4. Room Length (ft)</label>
+              <input type="number" id="calcLength" class="calc-input" value="25" min="4" max="500" oninput="syncFromDimensions()" />
+            </div>
+          </div>
+
+          <div class="calc-field">
+            <label for="calcTotalSqft" data-i18n="calc_lbl_total">Or Enter Total Area Directly (Sq. Ft.)</label>
+            <input type="number" id="calcTotalSqft" class="calc-input" value="500" min="50" max="50000" oninput="recalcEstimate()" />
+          </div>
+        </div>
+
+        <div class="calc-result">
+          <div>
+            <div class="calc-result-label" data-i18n="calc_res_title">Estimated Installed Project Range</div>
+            <div class="calc-price-range" id="calcPriceRange">$4,250 - $6,600</div>
+            <div style="font-size:13px; color:#E2BE7F; font-weight:700;" id="calcSummaryLine">Hardwood - Residential (500 sq. ft.)</div>
+          </div>
+
+          <div class="calc-breakdown">
+            <div class="calc-b-row">
+              <span data-i18n="calc_net_area">Net Floor Area</span>
+              <strong id="calcNetArea">500 sq. ft.</strong>
+            </div>
+            <div class="calc-b-row">
+              <span data-i18n="calc_waste_area">Recommended Material (+10% Cut Allowance)</span>
+              <strong id="calcOrderArea">550 sq. ft.</strong>
+            </div>
+            <div class="calc-b-row">
+              <span data-i18n="calc_install_inc">Includes Pro Subfloor Check &amp; Installation</span>
+              <strong data-i18n="calc_yes">Included</strong>
+            </div>
+          </div>
+
+          <div>
+            <button type="button" class="btn-brass" style="width:100%;" onclick="sendEstimateToForm()" data-i18n="calc_send_btn">Lock In Exact Free On-Site Quote</button>
+            <p class="calc-disclaimer" style="margin-top:12px;" data-i18n="calc_disclaimer">
+              Online ballpark guide only. Final pricing is confirmed after our free in-home or on-site laser measurement and material selection.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THREE SECTORS EDITORIAL BENTO -->
+  <section class="section" id="sectors">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-kicker" data-i18n="sectors_kicker">Specialized Project Sectors</span>
+        <h2 class="section-title" data-i18n="sectors_title">Engineered for Homes, Commercial Venues &amp; Builders</h2>
+        <p class="section-subtitle" data-i18n="sectors_subtitle">
+          Whether upgrading a single family residence or delivering high-traffic commercial flooring on tight construction schedules, our crews deliver spotless results.
+        </p>
+      </div>
+
+      <div class="sectors-grid">
+        <article class="sector-card">
+          <img src="images/floor_residential.png" alt="Residential Flooring Installation" class="sector-img" />
+          <div class="sector-body">
+            <span class="sector-num">01 / RESIDENTIAL</span>
+            <h3 data-i18n="card_res_title">Residential Interiors</h3>
+            <p data-i18n="card_res_desc">
+              We work within your budget, fulfill your specific design requirements, and exceed your expectations with clean, dust-conscious installation across living areas, bedrooms, kitchens, and basements.
+            </p>
+          </div>
+        </article>
+
+        <article class="sector-card">
+          <img src="images_opt2/opt2_commercial_lvp.jpg" alt="Commercial High-Traffic Flooring" class="sector-img" />
+          <div class="sector-body">
+            <span class="sector-num">02 / COMMERCIAL</span>
+            <h3 data-i18n="card_com_title">Commercial Environments</h3>
+            <p data-i18n="card_com_desc">
+              Durability is an absolute must for high-traffic spaces such as offices, retail stores, restaurants, schools, healthcare suites, and hospitality venues. We match the right commercial-grade surface to your budget and maintenance needs.
+            </p>
+          </div>
+        </article>
+
+        <article class="sector-card">
+          <img src="images_opt2/opt2_tile_stone.jpg" alt="New Construction Flooring" class="sector-img" />
+          <div class="sector-body">
+            <span class="sector-num">03 / NEW CONSTRUCTION</span>
+            <h3 data-i18n="card_new_title">New Construction</h3>
+            <p data-i18n="card_new_desc">
+              New construction projects demand pre-construction planning, blueprint takeoffs, and coordinated scheduling. We collaborate closely with builders and owners to deliver accurate proposals that reflect scope, budget, and finish standards.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-STEP WHITE-GLOVE PROCESS -->
+  <section class="section section-white" id="process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="proc_kicker">How We Work</span>
+        <h2 class="section-title" data-i18n="proc_title">From First Measurement to Final Walkthrough</h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <div class="process-step">01</div>
+          <h4 data-i18n="proc_1_t">Free On-Site Measure</h4>
+          <p data-i18n="proc_1_d">We visit your home or jobsite in Detroit or Metro Michigan to measure every room accurately and inspect subfloor conditions.</p>
+        </div>
+        <div class="process-card">
+          <div class="process-step">02</div>
+          <h4 data-i18n="proc_2_t">Sample &amp; Brand Match</h4>
+          <p data-i18n="proc_2_d">Compare real planks, carpet, and stone samples from Mohawk, Armstrong, Bruce, and Shaw in your space's actual lighting.</p>
+        </div>
+        <div class="process-card">
+          <div class="process-step">03</div>
+          <h4 data-i18n="proc_3_t">Precision Installation</h4>
+          <p data-i18n="proc_3_d">Our experienced installers handle removal, subfloor prep, precision cuts, transitions, and trim with clean jobsite discipline.</p>
+        </div>
+        <div class="process-card">
+          <div class="process-step">04</div>
+          <h4 data-i18n="proc_4_t">Final Walkthrough</h4>
+          <p data-i18n="proc_4_d">We inspect every seam and corner with you before sign-off and share care tips so your floors look brand new for years.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS STRIP -->
+  <section class="brands-strip">
+    <div class="container" style="text-align:center;">
+      <span class="section-kicker" data-i18n="brands_kicker">Authorized Manufacturer Partners</span>
+      <h3 style="font-family:var(--font-serif); font-size:32px; font-weight:600; margin-top:4px;" data-i18n="brands_title">Customer Care, Quality Products &amp; Proven Brands</h3>
+      <div class="brands-row">
+        <div class="brand-tile">
+          <img src="images/brand_mohawk.png" alt="Mohawk Flooring" style="height: 112px; width: auto; max-width: none; mix-blend-mode: multiply;" />
+        </div>
+        <div class="brand-tile">
+          <img src="images/brand_armstrong_white.png" alt="Armstrong Flooring" style="height: 38px; width: auto; filter: invert(1); mix-blend-mode: multiply;" />
+        </div>
+        <div class="brand-tile">
+          <img src="images/brand_bruce_red.png" alt="Bruce Hardwood Floors" style="height: 30px; width: auto;" />
+        </div>
+        <div class="brand-tile">
+          <div class="brand-wordmark">
+            <span class="brand-wordmark-main" style="color: #0F2357;">Shaw</span>
+            <span class="brand-wordmark-sub">FLOORS</span>
+          </div>
+        </div>
+        <div class="brand-tile">
+          <div class="brand-wordmark">
+            <span class="brand-wordmark-main" style="color: #8C1D2C;">K&auml;hrs</span>
+            <span class="brand-wordmark-sub">HARDWOOD</span>
+          </div>
+        </div>
+        <div class="brand-tile">
+          <div class="brand-wordmark">
+            <span class="brand-wordmark-main" style="color: #2E6B34; font-size: 22px;">SmartStrand</span>
+            <span class="brand-wordmark-sub">CARPET</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FREE IN-HOME ESTIMATE -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info-box">
+        <div>
+          <span class="section-kicker" style="color:#E2BE7F;" data-i18n="contact_kicker">Schedule Your Free Estimate</span>
+          <h3 data-i18n="contact_title">Let's Bring Your Floor Project to Life</h3>
+          <p style="color:rgba(255,255,255,0.72); font-size:14.5px; margin-top:10px;" data-i18n="contact_sub">
+            Call us directly or submit your project details for a fast, no-obligation in-home or commercial estimate.
+          </p>
+        </div>
+
+        <div class="contact-detail">
+          <span data-i18n="contact_phone_lbl">Direct Phone</span>
+          <a href="tel:2486323647">(248) 632-3647</a>
+        </div>
+        <div class="contact-detail">
+          <span data-i18n="contact_email_lbl">Official Email</span>
+          <a href="mailto:info@universalfloorcovering.com">info@universalfloorcovering.com</a>
+        </div>
+        <div class="contact-detail">
+          <span data-i18n="contact_loc_lbl">Service Area</span>
+          <strong>Detroit, Michigan 48209 &amp; Surrounding Metro Areas</strong>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <a href="tel:2486323647" class="btn-brass" style="width:100%;" data-i18n="contact_call_now">Call Now: (248) 632-3647</a>
+          <a href="https://wa.me/12486323647" target="_blank" rel="noopener" class="btn-whatsapp" style="width:100%;">
+            <svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true" style="flex-shrink:0;">
+              <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.352.616 4.648 1.787 6.672L2.667 29.333l6.827-1.787a13.28 13.28 0 0 0 6.51 1.707h.005c7.36 0 13.324-5.973 13.324-13.249 0-3.541-1.379-6.869-3.883-9.376a13.237 13.237 0 0 0-9.446-3.961zm7.781 18.773c-.331.928-1.92 1.771-2.667 1.883-.683.101-1.547.144-2.496-.16-.576-.187-1.317-.432-2.267-.843-3.989-1.723-6.592-5.733-6.795-6-.203-.267-1.621-2.16-1.621-4.123 0-1.963 1.024-2.928 1.387-3.328.363-.4.789-.501 1.051-.501.261 0 .523.005.752.016.24.011.565-.091.885.677.331.789 1.12 2.731 1.216 2.928.096.197.16.427.032.688-.128.261-.192.427-.384.651-.192.224-.405.501-.576.672-.192.192-.395.4-.171.789.224.389 1.003 1.653 2.155 2.677 1.483 1.323 2.731 1.733 3.12 1.925.389.192.613.16.843-.096.229-.256.971-1.131 1.232-1.52.261-.389.523-.325.88-.192.363.133 2.288 1.077 2.683 1.275.395.197.656.293.752.459.096.165.096.955-.235 1.883z"/>
+            </svg>
+            <span data-i18n="contact_wa_now">Message on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h3 style="font-family:var(--font-serif); font-size:32px; margin-bottom:6px;" data-i18n="form_title">Request a Free In-Home Estimate</h3>
+        <p style="font-size:14px; color:var(--ink-secondary); margin-bottom:24px;" data-i18n="form_sub">
+          Tell us about your space and preferred material. We respond promptly to schedule your visit.
+        </p>
+
+        <form id="estimateForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fName" data-i18n="f_name">Full Name</label>
+              <input type="text" id="fName" class="form-control" required placeholder="John Smith" />
+            </div>
+            <div class="form-group">
+              <label for="fPhone" data-i18n="f_phone">Phone Number</label>
+              <input type="tel" id="fPhone" class="form-control" required placeholder="(248) 555-0199" />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fEmail" data-i18n="f_email">Email Address</label>
+              <input type="email" id="fEmail" class="form-control" required placeholder="you@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="fService" data-i18n="f_service">Flooring Type</label>
+              <select id="fService" class="form-control">
+                <option value="Hardwood">Hardwood (Solid &amp; Engineered)</option>
+                <option value="Luxury Vinyl (LVP)">Luxury Vinyl Plank (LVP)</option>
+                <option value="Carpet">Carpet &amp; Rugs</option>
+                <option value="Tile &amp; Stone">Porcelain Tile &amp; Stone</option>
+                <option value="Laminate">Architectural Laminate</option>
+                <option value="Multiple / Not Sure">Multiple / Need Advice</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="fNotes" data-i18n="f_notes">Project Details &amp; Approximate Size</label>
+            <textarea id="fNotes" class="form-control" placeholder="Share room count, approximate square footage, and preferred timeline..."></textarea>
+          </div>
+
+          <button type="submit" id="btnSubmitEmail" class="btn-primary" style="width:100%; padding:15px 18px;" data-i18n="f_submit">Send Estimate Request</button>
+          <div class="form-success" id="formSuccessMsg" data-i18n="f_success">
+            Thank you! Your estimate request has been received. Our team will contact you shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div style="display:flex; align-items:center; gap:14px;">
+          <img src="images/logo_white.png" alt="Universal Floor Covering" style="height:44px; width:auto;" />
+          <div>
+            <div style="font-family:var(--font-serif); font-size:22px; color:#fff; font-weight:600;">Universal Floor Covering</div>
+            <div style="font-size:12px; color:#E2BE7F;">universalfloorcovering.com</div>
+          </div>
+        </div>
+        <div style="display:flex; gap:24px; flex-wrap:wrap; font-size:13px;">
+          <a href="#materials" data-i18n="nav_materials">Flooring Studio</a>
+          <a href="#calculator" data-i18n="nav_calculator">Instant Estimator</a>
+          <a href="#sectors" data-i18n="nav_sectors">Project Sectors</a>
+          <a href="#contact" data-i18n="nav_contact">Free Estimate</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Universal Floor Covering. Detroit, Michigan 48209. All rights reserved.</span>
+        <span>Powered by <a href="https://itcyberwork.com" target="_blank" rel="noopener" style="color:#E2BE7F; font-weight:700;">IT Cyberwork</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    let currentLang = 'en';
+    let currentMaterialKey = 'hardwood';
+    let currentSectorKey = 'residential';
+
+    const MATERIALS = {
+      hardwood: {
+        img: 'images_opt2/opt2_hero_hardwood.jpg',
+        rateMin: 8.5, rateMax: 13.5,
+        en: {
+          badge: 'Solid & Engineered Oak',
+          title: 'Solid & Engineered Hardwood',
+          desc: 'Warm architectural character that elevates any home and increases resale value. Professionally acclimated and installed over leveled subfloors for smooth, quiet performance through every Michigan season.',
+          tags: ['Living Rooms', 'Dining Areas', 'Master Suites', 'Hallways', 'Executive Offices']
+        },
+        es: {
+          badge: 'Madera Solida y de Ingenieria',
+          title: 'Madera Solida y de Ingenieria (Hardwood)',
+          desc: 'Calidez arquitectonica que realza cualquier hogar y aumenta el valor de tu propiedad. Aclimatada e instalada con precision sobre subpisos nivelados para un acabado firme y duradero.',
+          tags: ['Salas', 'Comedores', 'Recamaras Principales', 'Pasillos', 'Oficinas Ejecutivas']
+        },
+        traffic: 90, water: 65, comfort: 85
+      },
+      vinyl: {
+        img: 'images_opt2/opt2_commercial_lvp.jpg',
+        rateMin: 5.5, rateMax: 9.0,
+        en: {
+          badge: '100% Waterproof LVP',
+          title: 'Luxury Vinyl Plank (LVP)',
+          desc: 'Authentic natural wood and stone aesthetics backed by 100% waterproof cores and scratch-resistant wear layers. Ideal for busy families, basements, kitchens, and high-traffic commercial suites.',
+          tags: ['Kitchens', 'Basements', 'Retail & Offices', 'Pet-Friendly Homes', 'Bathrooms']
+        },
+        es: {
+          badge: 'Vinilo de Lujo 100% Impermeable',
+          title: 'Piso Vinilico de Lujo (LVP)',
+          desc: 'Apariencia natural de madera o piedra con proteccion 100% contra agua y capa anti-rayaduras. Ideal para familias activas, sotanos, cocinas y locales comerciales de alto trafico.',
+          tags: ['Cocinas', 'Sotanos', 'Oficinas y Tiendas', 'Hogares con Mascotas', 'Banos']
+        },
+        traffic: 95, water: 100, comfort: 82
+      },
+      carpet: {
+        img: 'images/hero_commercial_carpet.jpg',
+        rateMin: 3.75, rateMax: 6.75,
+        en: {
+          badge: 'Residential Plush & Commercial Tiles',
+          title: 'Carpet & Commercial Flooring',
+          desc: 'From ultra-soft stain-resistant residential carpet for cozy bedrooms to modular commercial carpet tiles built for offices, corridors, hotels, and high-traffic facilities.',
+          tags: ['Bedrooms', 'Stairs & Lofts', 'Corporate Offices', 'Hospitality', 'Schools']
+        },
+        es: {
+          badge: 'Residencial y Alfombra Comercial',
+          title: 'Alfombra Residencial y Comercial',
+          desc: 'Desde alfombra residencial suave resistente a manchas para recamaras hasta loseta modular comercial de uso rudo para oficinas, pasillos, hoteles y edificios.',
+          tags: ['Recamaras', 'Escaleras', 'Oficinas Corporativas', 'Hoteles', 'Escuelas']
+        },
+        traffic: 84, water: 45, comfort: 100
+      },
+      tile: {
+        img: 'images_opt2/opt2_tile_stone.jpg',
+        rateMin: 9.5, rateMax: 16.0,
+        en: {
+          badge: 'Porcelain & Natural Stone',
+          title: 'Porcelain Tile & Natural Stone',
+          desc: 'Architectural longevity with crisp grout lines and effortless maintenance. Precision-leveled porcelain, ceramic, and natural stone installations for kitchens, baths, foyers, and commercial lobbies.',
+          tags: ['Kitchens', 'Bathrooms', 'Entry Foyers', 'Restaurants', 'Commercial Lobbies']
+        },
+        es: {
+          badge: 'Porcelanato y Piedra Natural',
+          title: 'Porcelanato, Ceramica y Piedra Natural',
+          desc: 'Durabilidad arquitectonica con cortes limpios y mantenimiento sencillo. Instalacion nivelada de porcelanato y piedra natural para cocinas, banos, recibidores y restaurantes.',
+          tags: ['Cocinas', 'Banos', 'Recibidores', 'Restaurantes', 'Recepciones Comerciales']
+        },
+        traffic: 98, water: 100, comfort: 60
+      },
+      laminate: {
+        img: 'images/floor_hardwood.png',
+        rateMin: 4.75, rateMax: 7.75,
+        en: {
+          badge: 'High-Definition AC4 / AC5',
+          title: 'Architectural Laminate',
+          desc: 'Rich wood-grain visuals with heavy abrasion resistance at an exceptional price point. Fast, clean floating installations with sound-dampening underlayment.',
+          tags: ['Living Areas', 'Home Offices', 'Rental Properties', 'Bedrooms', 'Budget Upgrades']
+        },
+        es: {
+          badge: 'Alta Resistencia AC4 / AC5',
+          title: 'Piso Laminado Arquitectonico',
+          desc: 'Veta de madera de alta definicion con gran resistencia al desgaste y excelente relacion calidad-precio. Instalacion rapida y limpia con bajo-piso acustico.',
+          tags: ['Salas', 'Oficinas en Casa', 'Propiedades de Renta', 'Recamaras', 'Remodelacion Rapida']
+        },
+        traffic: 88, water: 75, comfort: 80
+      }
+    };
+
+    const I18N = {
+      en: {
+        top_location: 'Detroit, Michigan 48209 & Metro Detroit',
+        top_scope: 'Residential, Commercial & New Construction',
+        nav_materials: 'Flooring Studio',
+        nav_calculator: 'Instant Estimator',
+        nav_sectors: 'Project Sectors',
+        nav_process: 'Our Process',
+        nav_contact: 'Free Estimate',
+        nav_cta: 'Free Estimate',
+        hero_eyebrow: 'Detroit Architectural Flooring Specialists',
+        hero_title: 'Crafted Floors Built for <em>Timeless Spaces.</em>',
+        hero_lead: 'Precision installation of Hardwood, Luxury Vinyl Plank, Commercial Carpet, Tile & Stone, and Laminate across Detroit and Metro Michigan. Dedicated to helping you find the perfect look at the best price.',
+        hero_cta_primary: 'Schedule Free In-Home Estimate',
+        hero_cta_secondary: 'Try Instant Sq. Ft. Estimator',
+        hero_quote: '"We are dedicated to helping you find the perfect look for the best price."',
+        stat_install: 'Expert Install',
+        stat_materials: 'Floor Types',
+        stat_estimate: 'In-Home Quote',
+        studio_kicker: 'Interactive Material Studio',
+        studio_title: 'Explore Every Surface Before You Commit',
+        studio_subtitle: 'Select a flooring category below to inspect durability ratings, ideal room applications, and expert installation recommendations.',
+        tab_hardwood: 'Hardwood (Solid & Engineered)',
+        tab_vinyl: 'Luxury Vinyl (LVP)',
+        tab_carpet: 'Carpet & Rugs',
+        tab_tile: 'Tile & Natural Stone',
+        tab_laminate: 'Architectural Laminate',
+        spec_traffic: 'Heavy Traffic Durability',
+        spec_water: 'Water & Moisture Resistance',
+        spec_comfort: 'Warmth & Acoustic Comfort',
+        spec_ideal_label: 'Recommended Spaces',
+        studio_btn: 'Estimate Cost for This Flooring',
+        calc_kicker: 'Instant Project Estimator',
+        calc_title: 'Calculate Your Area & Turnkey Estimate in Seconds',
+        calc_subtitle: 'Enter your room dimensions or total square footage to see recommended material quantity (including standard 10% cut allowance) and a realistic installed budget range.',
+        calc_lbl_sector: '1. Property Type',
+        sec_res: 'Residential',
+        sec_com: 'Commercial',
+        sec_new: 'New Construction',
+        calc_lbl_mat: '2. Flooring Material',
+        calc_lbl_width: '3. Room Width (ft)',
+        calc_lbl_length: '4. Room Length (ft)',
+        calc_lbl_total: 'Or Enter Total Area Directly (Sq. Ft.)',
+        calc_res_title: 'Estimated Installed Project Range',
+        calc_net_area: 'Net Floor Area',
+        calc_waste_area: 'Recommended Material (+10% Cut Allowance)',
+        calc_install_inc: 'Includes Pro Subfloor Check & Installation',
+        calc_yes: 'Included',
+        calc_send_btn: 'Lock In Exact Free On-Site Quote',
+        calc_disclaimer: 'Online ballpark guide only. Final pricing is confirmed after our free in-home or on-site laser measurement and material selection.',
+        sectors_kicker: 'Specialized Project Sectors',
+        sectors_title: 'Engineered for Homes, Commercial Venues & Builders',
+        sectors_subtitle: 'Whether upgrading a single family residence or delivering high-traffic commercial flooring on tight construction schedules, our crews deliver spotless results.',
+        card_res_title: 'Residential Interiors',
+        card_res_desc: 'We work within your budget, fulfill your specific design requirements, and exceed your expectations with clean, dust-conscious installation across living areas, bedrooms, kitchens, and basements.',
+        card_com_title: 'Commercial Environments',
+        card_com_desc: 'Durability is an absolute must for high-traffic spaces such as offices, retail stores, restaurants, schools, healthcare suites, and hospitality venues. We match the right commercial-grade surface to your budget and maintenance needs.',
+        card_new_title: 'New Construction',
+        card_new_desc: 'New construction projects demand pre-construction planning, blueprint takeoffs, and coordinated scheduling. We collaborate closely with builders and owners to deliver accurate proposals that reflect scope, budget, and finish standards.',
+        proc_kicker: 'How We Work',
+        proc_title: 'From First Measurement to Final Walkthrough',
+        proc_1_t: 'Free On-Site Measure',
+        proc_1_d: 'We visit your home or jobsite in Detroit or Metro Michigan to measure every room accurately and inspect subfloor conditions.',
+        proc_2_t: 'Sample & Brand Match',
+        proc_2_d: 'Compare real planks, carpet, and stone samples from Mohawk, Armstrong, Bruce, and Shaw in your space\'s actual lighting.',
+        proc_3_t: 'Precision Installation',
+        proc_3_d: 'Our experienced installers handle removal, subfloor prep, precision cuts, transitions, and trim with clean jobsite discipline.',
+        proc_4_t: 'Final Walkthrough',
+        proc_4_d: 'We inspect every seam and corner with you before sign-off and share care tips so your floors look brand new for years.',
+        brands_kicker: 'Authorized Manufacturer Partners',
+        brands_title: 'Customer Care, Quality Products & Proven Brands',
+        contact_kicker: 'Schedule Your Free Estimate',
+        contact_title: 'Let\'s Bring Your Floor Project to Life',
+        contact_sub: 'Call us directly or submit your project details for a fast, no-obligation in-home or commercial estimate.',
+        contact_phone_lbl: 'Direct Phone',
+        contact_email_lbl: 'Official Email',
+        contact_loc_lbl: 'Service Area',
+        contact_call_now: 'Call Now: (248) 632-3647',
+        contact_wa_now: 'Message on WhatsApp',
+        form_title: 'Request a Free In-Home Estimate',
+        form_sub: 'Tell us about your space and preferred material. We respond promptly to schedule your visit.',
+        f_name: 'Full Name',
+        f_phone: 'Phone Number',
+        f_email: 'Email Address',
+        f_service: 'Flooring Type',
+        f_notes: 'Project Details & Approximate Size',
+        f_submit: 'Send Estimate Request',
+        f_success: 'Thank you! Your estimate request has been received. Our team will contact you shortly.'
+      },
+      es: {
+        top_location: 'Detroit, Michigan 48209 y Area Metropolitana',
+        top_scope: 'Residencial, Comercial y Nueva Construccion',
+        nav_materials: 'Estudio de Pisos',
+        nav_calculator: 'Calculadora',
+        nav_sectors: 'Sectores',
+        nav_process: 'Proceso',
+        nav_contact: 'Cotizacion Gratis',
+        nav_cta: 'Cotizacion Gratis',
+        hero_eyebrow: 'Especialistas en Pisos Arquitectonicos en Detroit',
+        hero_title: 'Pisos de Alta Precision para <em>Espacios Inolvidables.</em>',
+        hero_lead: 'Instalacion experta de Madera Solida e Ingenieria, Vinilo de Lujo (LVP), Alfombra Comercial y Residencial, Porcelanato, Piedra y Laminado en Detroit y Metro Michigan.',
+        hero_cta_primary: 'Agendar Cotizacion Gratis a Domicilio',
+        hero_cta_secondary: 'Probar Calculadora de Presupuesto',
+        hero_quote: '"Nos dedicamos a ayudarte a encontrar el estilo perfecto al mejor precio."',
+        stat_install: 'Instalacion Experta',
+        stat_materials: 'Tipos de Piso',
+        stat_estimate: 'Cotizacion Gratis',
+        studio_kicker: 'Estudio Interactivo de Materiales',
+        studio_title: 'Explora Cada Superficie Antes de Elegir',
+        studio_subtitle: 'Selecciona una categoria de piso para revisar durabilidad, espacios recomendados y detalles de instalacion profesional.',
+        tab_hardwood: 'Madera (Hardwood)',
+        tab_vinyl: 'Vinilo de Lujo (LVP)',
+        tab_carpet: 'Alfombra y Tapetes',
+        tab_tile: 'Porcelanato y Piedra',
+        tab_laminate: 'Piso Laminado',
+        spec_traffic: 'Resistencia a Trafico Pesado',
+        spec_water: 'Resistencia al Agua y Humedad',
+        spec_comfort: 'Calidez y Confort Acustico',
+        spec_ideal_label: 'Espacios Recomendados',
+        studio_btn: 'Calcular Costo de Este Piso',
+        calc_kicker: 'Calculadora Instantanea de Proyecto',
+        calc_title: 'Calcula tu Area y Presupuesto Estimado en Segundos',
+        calc_subtitle: 'Ingresa las medidas de tu habitacion o pies cuadrados totales para ver el material recomendado (con 10% extra de corte) y un rango estimado ya instalado.',
+        calc_lbl_sector: '1. Tipo de Propiedad',
+        sec_res: 'Residencial',
+        sec_com: 'Comercial',
+        sec_new: 'Nueva Construccion',
+        calc_lbl_mat: '2. Material de Piso',
+        calc_lbl_width: '3. Ancho (pies)',
+        calc_lbl_length: '4. Largo (pies)',
+        calc_lbl_total: 'O Ingresa el Area Total Directamente (Pies Cuadrados)',
+        calc_res_title: 'Rango Estimado Llave en Mano (Instalado)',
+        calc_net_area: 'Area Neta del Piso',
+        calc_waste_area: 'Material Recomendado (+10% Margen de Corte)',
+        calc_install_inc: 'Incluye Revision de Subpiso e Instalacion Profesional',
+        calc_yes: 'Incluido',
+        calc_send_btn: 'Solicitar Cotizacion Exacta Gratis en Sitio',
+        calc_disclaimer: 'Guia estimada en linea. El precio final exacto se confirma tras nuestra medicion gratuita en tu hogar u obra y seleccion de material.',
+        sectors_kicker: 'Sectores Especializados',
+        sectors_title: 'Disenado para Hogares, Comercios y Constructores',
+        sectors_subtitle: 'Desde remodelaciones residenciales hasta proyectos comerciales de alto trafico con fechas estrictas de entrega, trabajamos con limpieza y precision.',
+        card_res_title: 'Interiores Residenciales',
+        card_res_desc: 'Trabajamos dentro de tu presupuesto, cumplimos tus requisitos de diseno y superamos tus expectativas con instalacion limpia en salas, recamaras, cocinas y sotanos.',
+        card_com_title: 'Espacios Comerciales',
+        card_com_desc: 'La durabilidad es indispensable en lugares de alto trafico como oficinas, tiendas, restaurantes, escuelas, clinicas y hoteles. Elegimos la superficie comercial ideal para tu operacion.',
+        card_new_title: 'Nueva Construccion',
+        card_new_desc: 'Los proyectos de obra nueva requieren planeacion previa, cuantificacion de planos y coordinacion puntual. Colaboramos contigo en cada etapa con una propuesta clara y completa.',
+        proc_kicker: 'Como Trabajamos',
+        proc_title: 'Desde la Primera Medicion hasta la Entrega Final',
+        proc_1_t: 'Medicion Gratis en Sitio',
+        proc_1_d: 'Visitamos tu casa u obra en Detroit y Metro Michigan para medir con exactitud y revisar las condiciones del subpiso.',
+        proc_2_t: 'Muestras y Marcas Lideres',
+        proc_2_d: 'Compara muestras reales de Mohawk, Armstrong, Bruce y Shaw directamente con la iluminacion de tu espacio.',
+        proc_3_t: 'Instalacion de Precision',
+        proc_3_d: 'Nuestros instaladores expertos se encargan del retiro, preparacion, cortes precisos, transiciones y molduras con total limpieza.',
+        proc_4_t: 'Revision Final Contigo',
+        proc_4_d: 'Revisamos cada detalle contigo al terminar y te damos recomendaciones de cuidado para que tus pisos duren anos.',
+        brands_kicker: 'Marcas y Proveedores de Confianza',
+        brands_title: 'Atencion al Cliente, Calidad y Marcas Reconocidas',
+        contact_kicker: 'Agenda tu Cotizacion Gratis',
+        contact_title: 'Hagamos Realidad tu Proyecto de Pisos',
+        contact_sub: 'Llamanos directo o envianos los detalles de tu proyecto para agendar tu medicion gratuita sin compromiso.',
+        contact_phone_lbl: 'Telefono Directo',
+        contact_email_lbl: 'Correo Oficial',
+        contact_loc_lbl: 'Area de Servicio',
+        contact_call_now: 'Llamar Ahora: (248) 632-3647',
+        contact_wa_now: 'Contactanos por WhatsApp',
+        form_title: 'Solicitar Cotizacion Gratis a Domicilio',
+        form_sub: 'Cuentanos sobre tu espacio y material preferido. Respondemos rapido para agendar tu visita.',
+        f_name: 'Nombre Completo',
+        f_phone: 'Telefono',
+        f_email: 'Correo Electronico',
+        f_service: 'Tipo de Piso',
+        f_notes: 'Detalles del Proyecto y Tamano Aproximado',
+        f_submit: 'Enviar Solicitud de Cotizacion',
+        f_success: 'Gracias! Hemos recibido tu solicitud de cotizacion. Nuestro equipo se comunicara contigo pronto.'
+      }
+    };
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.getElementById('btnLangEn').classList.toggle('active', lang === 'en');
+      document.getElementById('btnLangEs').classList.toggle('active', lang === 'es');
+
+      const dict = I18N[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const key = el.getAttribute('data-i18n-html');
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+      renderMaterial(currentMaterialKey);
+      recalcEstimate();
+    }
+
+    function selectMaterial(key) {
+      currentMaterialKey = key;
+      document.querySelectorAll('.mat-tab').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-mat') === key);
+      });
+      renderMaterial(key);
+    }
+
+    function renderMaterial(key) {
+      const m = MATERIALS[key] || MATERIALS.hardwood;
+      const copy = m[currentLang];
+      document.getElementById('studioImg').src = m.img;
+      document.getElementById('studioBadge').textContent = copy.badge;
+      document.getElementById('studioTitle').textContent = copy.title;
+      document.getElementById('studioDesc').textContent = copy.desc;
+
+      document.getElementById('valTraffic').textContent = m.traffic + '%';
+      document.getElementById('barTraffic').style.width = m.traffic + '%';
+      document.getElementById('valWater').textContent = m.water + '%';
+      document.getElementById('barWater').style.width = m.water + '%';
+      document.getElementById('valComfort').textContent = m.comfort + '%';
+      document.getElementById('barComfort').style.width = m.comfort + '%';
+
+      const tagsWrap = document.getElementById('studioTags');
+      tagsWrap.innerHTML = '';
+      copy.tags.forEach(t => {
+        const span = document.createElement('span');
+        span.className = 'ideal-tag';
+        span.textContent = t;
+        tagsWrap.appendChild(span);
+      });
+    }
+
+    function jumpToEstimatorWithMaterial() {
+      document.getElementById('calcMaterialSelect').value = currentMaterialKey;
+      recalcEstimate();
+      document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function setCalcSector(sec) {
+      currentSectorKey = sec;
+      document.querySelectorAll('.calc-pill').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-sector') === sec);
+      });
+      recalcEstimate();
+    }
+
+    function syncFromDimensions() {
+      const w = Math.max(1, parseFloat(document.getElementById('calcWidth').value) || 0);
+      const l = Math.max(1, parseFloat(document.getElementById('calcLength').value) || 0);
+      document.getElementById('calcTotalSqft').value = Math.round(w * l);
+      recalcEstimate();
+    }
+
+    function recalcEstimate() {
+      const matKey = document.getElementById('calcMaterialSelect').value || 'hardwood';
+      const m = MATERIALS[matKey] || MATERIALS.hardwood;
+      const netSqft = Math.max(50, Math.round(parseFloat(document.getElementById('calcTotalSqft').value) || 500));
+      const orderSqft = Math.ceil(netSqft * 1.10);
+      const sectorMult = currentSectorKey === 'commercial' ? 1.12 : (currentSectorKey === 'newbuild' ? 0.95 : 1.0);
+
+      const minCost = Math.round(orderSqft * m.rateMin * sectorMult / 50) * 50;
+      const maxCost = Math.round(orderSqft * m.rateMax * sectorMult / 50) * 50;
+
+      const unit = currentLang === 'es' ? 'pies²' : 'sq. ft.';
+      document.getElementById('calcPriceRange').textContent = '$' + minCost.toLocaleString() + ' - $' + maxCost.toLocaleString();
+      document.getElementById('calcNetArea').textContent = netSqft.toLocaleString() + ' ' + unit;
+      document.getElementById('calcOrderArea').textContent = orderSqft.toLocaleString() + ' ' + unit;
+
+      const secLabel = I18N[currentLang][currentSectorKey === 'commercial' ? 'sec_com' : (currentSectorKey === 'newbuild' ? 'sec_new' : 'sec_res')];
+      document.getElementById('calcSummaryLine').textContent = m[currentLang].title + ' | ' + secLabel + ' (' + netSqft.toLocaleString() + ' ' + unit + ')';
+    }
+
+    function sendEstimateToForm() {
+      const matKey = document.getElementById('calcMaterialSelect').value || 'hardwood';
+      const netSqft = document.getElementById('calcTotalSqft').value || '500';
+      const range = document.getElementById('calcPriceRange').textContent;
+      const summary = document.getElementById('calcSummaryLine').textContent;
+
+      const mapVal = { hardwood: 'Hardwood', vinyl: 'Luxury Vinyl (LVP)', carpet: 'Carpet', tile: 'Tile & Stone', laminate: 'Laminate' };
+      document.getElementById('fService').value = mapVal[matKey] || 'Hardwood';
+      document.getElementById('fNotes').value =
+        (currentLang === 'es' ? 'Estimado en linea: ' : 'Online Estimate Request: ') +
+        summary + ' | ' + (currentLang === 'es' ? 'Rango orientativo: ' : 'Ballpark range: ') + range +
+        ' (' + netSqft + ' sq ft).';
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('fName').focus();
+    }
+
+    function buildEstimateMessageText() {
+      const name = document.getElementById('fName').value.trim() || (currentLang === 'es' ? 'Cliente' : 'Customer');
+      const phone = document.getElementById('fPhone').value.trim();
+      const email = document.getElementById('fEmail').value.trim();
+      const service = document.getElementById('fService').value;
+      const notes = document.getElementById('fNotes').value.trim();
+      return (
+        'Universal Floor Covering - Free Estimate Request\n' +
+        'Name: ' + name + '\n' +
+        (phone ? 'Phone: ' + phone + '\n' : '') +
+        (email ? 'Email: ' + email + '\n' : '') +
+        'Flooring Type: ' + service + '\n' +
+        (notes ? 'Project Details: ' + notes : '')
+      );
+    }
+
+    function sendEstimateViaWhatsApp() {
+      const nameEl = document.getElementById('fName');
+      const phoneEl = document.getElementById('fPhone');
+      if (!nameEl.value.trim()) {
+        nameEl.focus();
+        nameEl.reportValidity();
+        return;
+      }
+      if (!phoneEl.value.trim()) {
+        phoneEl.focus();
+        phoneEl.reportValidity();
+        return;
+      }
+      const msg = encodeURIComponent(buildEstimateMessageText());
+      window.open('https://wa.me/12486323647?text=' + msg, '_blank', 'noopener');
+    }
+
+    async function handleFormSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('btnSubmitEmail');
+      const successBox = document.getElementById('formSuccessMsg');
+      const origText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = currentLang === 'es' ? 'Enviando...' : 'Sending...';
+
+      const payload = {
+        name: document.getElementById('fName').value.trim(),
+        phone: document.getElementById('fPhone').value.trim(),
+        email: document.getElementById('fEmail').value.trim(),
+        flooring_type: document.getElementById('fService').value,
+        project_details: document.getElementById('fNotes').value.trim(),
+        _subject: 'New Free Estimate Request - Universal Floor Covering',
+        _template: 'table'
+      };
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/info@universalfloorcovering.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('Form delivery fallback');
+        successBox.style.display = 'block';
+        document.getElementById('estimateForm').reset();
+      } catch (err) {
+        const subject = encodeURIComponent('Free Estimate Request - ' + payload.flooring_type + ' (' + payload.name + ')');
+        const body = encodeURIComponent(buildEstimateMessageText());
+        successBox.style.display = 'block';
+        window.location.href = 'mailto:info@universalfloorcovering.com?subject=' + subject + '&body=' + body;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = origText;
+      }
+    }
+
+    // Initialize default English state
+    renderMaterial('hardwood');
+    recalcEstimate();
+  </script>
+</body>
+</html>
