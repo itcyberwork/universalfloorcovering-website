@@ -11,6 +11,9 @@
   <meta name="theme-color" content="#141311" />
   <meta name="geo.region" content="US" />
   <link rel="canonical" href="https://www.universalfloorcovering.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.universalfloorcovering.com/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.universalfloorcovering.com/" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
@@ -28,33 +31,78 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "name": "Universal Floor Covering",
-    "url": "https://www.universalfloorcovering.com/",
-    "logo": "https://www.universalfloorcovering.com/images/logo_dark.png",
-    "image": "https://www.universalfloorcovering.com/images_opt2/opt2_hero_hardwood.jpg",
-    "telephone": "+1-248-632-3647",
-    "email": "info@universalfloorcovering.com",
-    "description": "Premier residential, commercial, and new construction flooring specialists delivering Hardwood, Luxury Vinyl Plank, Commercial Carpet and Area Rugs, Tile and Natural Stone, and Laminate installation from Michigan to projects nationwide across the United States.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Detroit",
-      "addressRegion": "MI",
-      "postalCode": "48209",
-      "addressCountry": "US"
-    },
-    "areaServed": [
-      { "@type": "Country", "name": "United States" },
-      { "@type": "State", "name": "Michigan" }
-    ],
-    "priceRange": "$$",
-    "serviceType": [
-      "Hardwood Flooring Installation",
-      "Luxury Vinyl Plank (LVP) and Sheet Vinyl",
-      "Residential and Commercial Carpet Installation",
-      "Ceramic Tile and Natural Stone",
-      "Laminate Flooring Installation",
-      "New Construction Commercial Flooring"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.universalfloorcovering.com/#website",
+        "url": "https://www.universalfloorcovering.com/",
+        "name": "Universal Floor Covering",
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://www.universalfloorcovering.com/#business",
+        "name": "Universal Floor Covering",
+        "url": "https://www.universalfloorcovering.com/",
+        "logo": "https://www.universalfloorcovering.com/images/logo_dark.png",
+        "image": "https://www.universalfloorcovering.com/images_opt2/opt2_hero_hardwood.jpg",
+        "telephone": "+1-248-632-3647",
+        "email": "info@universalfloorcovering.com",
+        "description": "Premier residential, commercial, and new construction flooring specialists delivering Hardwood, Luxury Vinyl Plank, Commercial Carpet and Area Rugs, Tile and Natural Stone, and Laminate installation from Michigan to projects nationwide across the United States.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Detroit",
+          "addressRegion": "MI",
+          "postalCode": "48209",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          { "@type": "Country", "name": "United States" },
+          { "@type": "State", "name": "Michigan" }
+        ],
+        "priceRange": "$$",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Architectural Residential and Commercial Flooring Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Solid and Engineered Hardwood Flooring Installation" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Luxury Vinyl Plank (LVP) and Sheet Vinyl Installation" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Residential and Commercial Carpet Installation" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Porcelain Tile and Natural Stone Flooring" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Laminate Flooring Installation" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "High-Traffic Commercial and New Construction Flooring" } }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What flooring types and brands does Universal Floor Covering install?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Universal Floor Covering installs solid and engineered hardwood, luxury vinyl plank (LVP), residential and commercial carpet, ceramic tile and natural stone, and laminate from premier brands including Mohawk, Armstrong Flooring, Bruce, Shaw, Kahrs, and SmartStrand."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Universal Floor Covering handle commercial and new construction flooring projects nationwide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Based in Detroit, Michigan, Universal Floor Covering serves homeowners, commercial developers, hotels, offices, retail spaces, and new construction projects locally and nationwide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I schedule a free flooring estimate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Call (248) 632-3647, message on WhatsApp, email info@universalfloorcovering.com, or submit your project details through the estimate form on www.universalfloorcovering.com."
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
